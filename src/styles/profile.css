@@ -1,0 +1,7 @@
+.avatar {
+    width: var(--avatar-size, 88px);
+    height: var(--avatar-size, 88px);
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+}

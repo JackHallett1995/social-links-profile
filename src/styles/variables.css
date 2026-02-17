@@ -1,0 +1,46 @@
+:root {
+  /* Colors (from style-guide.md) */
+  --color-green: hsl(75, 94%, 57%);
+  --color-white: hsl(0, 0%, 100%);
+  --grey-700: hsl(0, 0%, 20%);
+  --grey-800: hsl(0, 0%, 12%);
+  --grey-900: hsl(0, 0%, 8%);
+
+  /* Semantic color names */
+  --color-bg: var(--grey-900);
+  --color-surface: var(--grey-800);
+  --color-text: var(--color-white);
+  --color-accent: var(--color-green);
+
+  /* Typography */
+  --font-family-inter: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  --fs-body: 14px;
+  --fw-regular: 400;
+  --fw-medium: 600;
+  --fw-bold: 700;
+  --line-height-base: 1.4;
+
+  /* Layout / spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+
+  /* Radii / borders / shadows */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --shadow-sm: 0 6px 18px rgba(0,0,0,0.4);
+
+  /* Avatar sizes */
+  --avatar-sm: 48px;
+  --avatar-md: 72px;
+  --avatar-lg: 96px;
+
+  /* Breakpoints (design sizes) */
+  --bp-design-mobile: 375px;
+  --bp-design-desktop: 1440px;
+
+  /* Transitions */
+  --transition-fast: 160ms;
+}
