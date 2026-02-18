@@ -1,7 +1,7 @@
 # Frontend Mentor — Social links profile
 
 Solution for the Frontend Mentor challenge: Social links profile  
- Live demo: [Add live URL here]
+ Live demo: [https://jackhallett1995.github.io/social-links-profile/]
 
 ## Table of contents
 
