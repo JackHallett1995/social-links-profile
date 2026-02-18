@@ -1,0 +1,27 @@
+@import "./styles/variables.css";
+
+.page-wrapper > main,
+.page-wrapper > main > section,
+.page-wrapper > main > section > article,
+#root {
+  height: 100%;
+  margin: 0; 
+}
+    body {
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+    font-family: var(--font-family-inter);
+    background-color: var(--grey-900);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+.page-wrapper {
+    box-sizing: border-box;
+    aspect-ratio: 384 / 611;
+    max-width: 384px;
+    width: 100%;
+}
